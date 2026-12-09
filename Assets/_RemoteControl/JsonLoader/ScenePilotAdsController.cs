@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using Unity.Services.LevelPlay;
@@ -89,6 +90,16 @@ public sealed class ScenePilotAdsController : MonoBehaviour
     // Optional gameplay-specific reward for the rewarded ad currently being shown.
     // It is consumed only by LevelPlay's reward callback, never by ad close.
     private Action pendingRewardCallback;
+    private string pendingRewardAdId;
+    private readonly Dictionary<string, Action> closedRewardCallbacks = new Dictionary<string, Action>();
+#if UNITY_EDITOR
+    // LevelPlay 9.5.1's five-second mock emits OnAdRewarded even on early Close.
+    private double editorMockShownAt;
+    private bool editorMockClosedEarly;
+    private bool RejectEarlyEditorMockReward(LevelPlayAdInfo info) =>
+        info != null && info.AdId == "editor_mock_ad_id" &&
+        (editorMockClosedEarly || Time.timeAsDouble - editorMockShownAt < 5d);
+#endif
 
     private void RecoverFullScreenAds()
     {
@@ -432,6 +443,7 @@ public sealed class ScenePilotAdsController : MonoBehaviour
         }
 
         // Claim the show before calling the SDK; callbacks may arrive later.
+        pendingRewardAdId = null;
         rewardedState.showing = true;
         rewardedReady = false;
         try
@@ -838,6 +850,8 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     private void DestroyRewarded()
     {
+        closedRewardCallbacks.Clear();
+        pendingRewardAdId = null;
         pendingRewardCallback = null;
         var old = rewardedAd;
         rewardedAd = null;
@@ -936,6 +950,11 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     private void HandleRewardedDisplayed(LevelPlayAdInfo info)
     {
+#if UNITY_EDITOR
+        editorMockShownAt = Time.timeAsDouble;
+        editorMockClosedEarly = false;
+#endif
+        pendingRewardAdId = RewardAdId(info);
         rewardedState.showing = true;
         rewardedReady = false;
         StopAdBreakCountdown();
@@ -944,8 +963,22 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     private void HandleRewardGranted(LevelPlayAdInfo info, LevelPlayReward reward)
     {
-        Action callback = pendingRewardCallback;
-        pendingRewardCallback = null;
+#if UNITY_EDITOR
+        if (RejectEarlyEditorMockReward(info))
+        {
+            Log("Editor rewarded preview closed early; no reward granted.");
+            return;
+        }
+#endif
+        string adId = RewardAdId(info);
+        Action callback = null;
+        if (adId != null && closedRewardCallbacks.TryGetValue(adId, out callback))
+            closedRewardCallbacks.Remove(adId);
+        else if (rewardedState.showing && pendingRewardAdId == adId)
+        {
+            callback = pendingRewardCallback;
+            pendingRewardCallback = null;
+        }
 
         if (callback != null)
         {
@@ -965,13 +998,37 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     private void HandleRewardedClosed(LevelPlayAdInfo info)
     {
-        // Closing without OnAdRewarded must never grant the gameplay reward.
+        // LevelPlay may confirm the reward AFTER OnAdClosed. Keep the callback
+        // attached to this impression, so a late reward cannot unlock a newer request.
+        string adId = RewardAdId(info) ?? pendingRewardAdId;
+#if UNITY_EDITOR
+        if (RejectEarlyEditorMockReward(info))
+        {
+            editorMockClosedEarly = true;
+            pendingRewardCallback = null;
+            if (adId != null) closedRewardCallbacks.Remove(adId);
+        }
+#endif
+        if (pendingRewardCallback != null && adId != null)
+        {
+            if (closedRewardCallbacks.Count >= 32)
+                closedRewardCallbacks.Remove(closedRewardCallbacks.Keys.First());
+            closedRewardCallbacks[adId] = pendingRewardCallback;
+        }
         pendingRewardCallback = null;
+        pendingRewardAdId = null;
         rewardedState.showing = false;
         rewardedReady = false;
         RequestAdLoad(true);
         // A gameplay listener must not prevent replacement loading.
         onRewardedClosed?.Invoke();
+    }
+
+    private static string RewardAdId(LevelPlayAdInfo info)
+    {
+        if (info == null) return null;
+        if (!string.IsNullOrEmpty(info.AdId)) return info.AdId;
+        return !string.IsNullOrEmpty(info.AuctionId) ? info.AuctionId : null;
     }
 
     private static LevelPlayBannerPosition ParseBannerPosition(string value)
