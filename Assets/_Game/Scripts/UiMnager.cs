@@ -70,20 +70,16 @@ public class UiMnager : MonoBehaviour
     }
     public void LoadBackground()
     {
-      foreach(BackgroundBtn bg in BackgrounButtons)
-        {
-            if(bg.i==PlayerPrefs.GetInt("Background"))
+        int selected = PlayerPrefs.GetInt("Background", 0);
+        BackgroundBtn fallback = null;
+        foreach (var buttons in new[] { BackgrounButtonsLSCP, BackgrounButtons })
+            foreach (var bg in buttons)
             {
-                bg.OnclickM();
+                if (bg == null || bg.BackgroundSprite == null) continue;
+                if (fallback == null || bg.i == 0) fallback = bg;
+                if (bg.i == selected) { ChangeBG(bg.BackgroundSprite); return; }
             }
-        }
-      foreach(BackgroundBtn bg in BackgrounButtonsLSCP)
-        {
-            if(bg.i==PlayerPrefs.GetInt("Background"))
-            {
-                bg.OnclickM();
-            }
-        }
+        if (fallback != null) ChangeBG(fallback.BackgroundSprite);
     }
     // Update is called once per frame
     void Update()
@@ -176,7 +172,8 @@ public class UiMnager : MonoBehaviour
         downp.SetActive(false);
         SettingsPanel.SetActive(false);
         BackgroundsP.SetActive(false);
-        ScreenShotBtn.SetActive(false);
+        // Studio shares View's Back and screenshot controls.
+        ScreenShotBtn.SetActive(true);
         SelectModBtn.SetActive(true);
         AnimationMode = true;
         LeftPanelLSCP.SetActive(false);
@@ -184,15 +181,19 @@ public class UiMnager : MonoBehaviour
         downpLSCP.SetActive(false);
         SettingsPanelLSCP.SetActive(false);
         BackgroundsPLSCP.SetActive(false);
-        ScreenShotBtnLSCP.SetActive(false);
+        ScreenShotBtnLSCP.SetActive(true);
         SelectModBtnLSCP.SetActive(true);
        
     }
     public void ChangeBG(Image IMG)
     {
-        BackgroundImage.GetComponent<Image>().sprite= IMG.sprite;
-        BackgroundImageLSCP.GetComponent<Image>().sprite= IMG.sprite;
-      
+        ChangeBG(IMG.sprite);
+    }
+    public void ChangeBG(Sprite sprite)
+    {
+        if (sprite == null) return;
+        BackgroundImage.GetComponent<Image>().sprite = sprite;
+        BackgroundImageLSCP.GetComponent<Image>().sprite = sprite;
     }
     public void TakeScreenshot()
     {

@@ -25,6 +25,7 @@ public sealed class LightCustomizePanel : MonoBehaviour
     public Image colorIcon, colorChevron;
     public Sprite colorWheelIcon, backIcon;
     public GameObject[] wardrobeElements;
+    public bool usePhoneLayout;
     [Header("Color availability")]
     [Tooltip("Parts where the Color button is disabled. Add or remove parts to control recoloring per section.")]
     public List<ChildrenParts> disabledColorParts = new List<ChildrenParts> { ChildrenParts.Eyes };
@@ -78,7 +79,8 @@ public sealed class LightCustomizePanel : MonoBehaviour
     private void ResolvePartTabs()
     {
         // Scene overrides can leave an older row beside the inherited prefab row.
-        Transform row = transform.Cast<Transform>().FirstOrDefault(t => t.name == "Light Wardrobe Parts" && t.gameObject.activeSelf)
+        Transform assignedRow = partTabs != null && partTabs.Length > 0 && partTabs[0] != null ? partTabs[0].transform.parent : null;
+        Transform row = usePhoneLayout && assignedRow != null && assignedRow.parent == transform ? assignedRow : transform.Cast<Transform>().FirstOrDefault(t => t.name == "Light Wardrobe Parts" && t.gameObject.activeSelf)
             ?? transform.Find("Light Wardrobe Parts");
         if (row == null) return;
         foreach (Transform sibling in transform)
@@ -101,8 +103,11 @@ public sealed class LightCustomizePanel : MonoBehaviour
             images.Add(tab.GetComponent<Image>());
         }
         partTabs = buttons.ToArray(); partTabLabels = labels.ToArray(); partTabImages = images.ToArray();
-        wardrobeElements = transform.Cast<Transform>().Where(t => t.gameObject.activeSelf &&
-            (t.name.StartsWith("Light Wardrobe") || t.name == "Light Clear Part")).Select(t => t.gameObject).ToArray();
+        wardrobeElements = usePhoneLayout
+            ? new[] { row.gameObject, previousButton.gameObject, nextButton.gameObject, clearButton.gameObject }
+                .Concat(itemButtons.Select(b => b.gameObject)).Concat(pageDots.Select(dot => dot.gameObject)).ToArray()
+            : transform.Cast<Transform>().Where(t => t.gameObject.activeSelf &&
+                (t.name.StartsWith("Light Wardrobe") || t.name == "Light Clear Part")).Select(t => t.gameObject).ToArray();
     }
 
     private void LateUpdate()
@@ -239,7 +244,7 @@ public sealed class LightCustomizePanel : MonoBehaviour
     private void SetColorView(bool visible)
     {
         colorHost.gameObject.SetActive(visible);
-        foreach (var category in categories) category.gameObject.SetActive(!visible);
+        foreach (var category in categories) category.gameObject.SetActive(!visible && !usePhoneLayout);
         if (visible)
         {
             visibleWardrobe.Clear();
@@ -269,6 +274,7 @@ public sealed class LightCustomizePanel : MonoBehaviour
 
     private void RefreshCategories()
     {
+        if (usePhoneLayout) return;
         for (int i = 0; i < categories.Length; i++)
         {
             bool selected = categories[i] == currentCategory;
@@ -307,15 +313,16 @@ public sealed class LightCustomizePanel : MonoBehaviour
         {
             var row = (RectTransform)partTabs[0].transform.parent;
             Vector2 min = row.anchorMin;
-            min.y = multipleRows ? .345f : .397f;
+            min.y = usePhoneLayout ? (multipleRows ? .69f : .735f) : multipleRows ? .345f : .397f;
             row.anchorMin = min;
+            if (usePhoneLayout) row.anchorMax = new Vector2(row.anchorMax.x, .82f);
         }
         for (int i = 0; i < itemButtons.Length; i++)
         {
             var card = (RectTransform)itemButtons[i].transform;
             Vector2 min = card.anchorMin, max = card.anchorMax;
-            min.y = multipleRows ? .195f : .205f;
-            max.y = multipleRows ? .325f : .375f;
+            min.y = usePhoneLayout ? .35f : multipleRows ? .195f : .205f;
+            max.y = usePhoneLayout ? .65f : multipleRows ? .325f : .375f;
             card.anchorMin = min;
             card.anchorMax = max;
         }

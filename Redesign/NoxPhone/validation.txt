@@ -1,0 +1,1 @@
+PASS: six home categories, Home navigation, all 17 parts accessible, clothing selection, inline palette, settings/background/studio panels, 1920x1080 Unity renders. No production PlayerPrefs changed.

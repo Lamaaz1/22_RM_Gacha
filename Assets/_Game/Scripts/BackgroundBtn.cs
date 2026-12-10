@@ -7,6 +7,8 @@ public class BackgroundBtn : MonoBehaviour
 {
     public int i;
     public Button btn;
+    public Sprite backgroundSprite;
+    public Sprite BackgroundSprite => backgroundSprite != null ? backgroundSprite : GetComponent<Image>().sprite;
     // Start is called before the first frame update
     void Start()
     {
@@ -15,7 +17,7 @@ public class BackgroundBtn : MonoBehaviour
     }
     public void OnclickM()
     {
-        UiMnager.instance.ChangeBG(GetComponent<Image>());
+        UiMnager.instance.ChangeBG(BackgroundSprite);
         SavePanel.instance.SaveBackGround(i);
     }
     // Update is called once per frame
