@@ -1,0 +1,604 @@
+﻿Fichier;Visibilite;Retour;Methode;Parametres
+Assets/_Game/Scripts/AddCharacterBtn.cs;private implicite;void;Start;
+Assets/_Game/Scripts/AddCharacterBtn.cs;private implicite;void;Update;
+Assets/_Game/Scripts/ads/AdsController.cs;private;void;Start;
+Assets/_Game/Scripts/ads/AdsController.cs;private implicite;void;Awake;
+Assets/_Game/Scripts/ads/AdsController.cs;public;void;StartDelayedAction;
+Assets/_Game/Scripts/ads/AdsController.cs;private;IEnumerator;WaitAndDo;
+Assets/_Game/Scripts/ads/AdsController.cs;private;IEnumerator;ShowCountdown;
+Assets/_Game/Scripts/ads/AdsController.cs;public;void;ShowInterstitialAd;
+Assets/_Game/Scripts/ads/AdsController.cs;public;void;ShowInterstitialAdTimer;float delay
+Assets/_Game/Scripts/ads/AdsController.cs;private;IEnumerator;ShowAdAfterDelay;float delay
+Assets/_Game/Scripts/ads/AdsController.cs;public;void;ShowRewardedInterstitialAd;Action completeMethod
+Assets/_Game/Scripts/ads/AdsController.cs;private;IEnumerator;FakeReward;Action callback
+Assets/_Game/Scripts/ads/AdsController.cs;public;void;TestReward;
+Assets/_Game/Scripts/ads/AdsController.cs;public;void;_ShowBannerAds;bool show
+Assets/_Game/Scripts/ads/AdsController.cs;public;void;NoAds;
+Assets/_Game/Scripts/ads/AdsMediation.cs;public;void;Init;
+Assets/_Game/Scripts/ads/AdsMediation.cs;private;void;OnInitSuccess;LevelPlayConfiguration config
+Assets/_Game/Scripts/ads/AdsMediation.cs;private;void;OnInitFailed;LevelPlayInitError error
+Assets/_Game/Scripts/ads/AdsMediation.cs;public;void;ShowRewardAd;Action onRewarded, string placement
+Assets/_Game/Scripts/ads/AdsMediation.cs;public;bool;ShowInterstital;
+Assets/_Game/Scripts/ads/AdsMediation.cs;public;void;ShowBanner;bool show
+Assets/_Game/Scripts/BackgroundBtn.cs;private implicite;void;Start;
+Assets/_Game/Scripts/BackgroundBtn.cs;public;void;OnclickM;
+Assets/_Game/Scripts/BackgroundBtn.cs;private implicite;void;Update;
+Assets/_Game/Scripts/BodyParts.cs;private implicite;void;Start;
+Assets/_Game/Scripts/BodyParts.cs;public;void;OnclickB;
+Assets/_Game/Scripts/CharacterButtonScrpt.cs;private implicite;void;Start;
+Assets/_Game/Scripts/CharacterButtonScrpt.cs;public;void;Onclick;
+Assets/_Game/Scripts/CharacterButtonScrpt.cs;private implicite;void;Update;
+Assets/_Game/Scripts/CharacterButtonScrpt.cs;public;void;Unlock;
+Assets/_Game/Scripts/CharacterButtonScrpt.cs;public;void;Open;
+Assets/_Game/Scripts/CharacterButtonScrpt.cs;public;void;Close;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;private implicite;void;Start;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;private implicite;void;Update;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;public;int;IndexS;out int indeex
+Assets/_Game/Scripts/ChoicesPrefabs.cs;public;void;Remplir;ChildrenParts PartName
+Assets/_Game/Scripts/ChoicesPrefabs.cs;private implicite;void;LoadSprites;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;public;void;ShowImage;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;public;void;ShwImg;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;private implicite;void;NextPage;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;private implicite;void;PreviousPage;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;public;void;ChooseColor;
+Assets/_Game/Scripts/ChoicesPrefabs.cs;public;void;ChangePart;int index, string partName
+Assets/_Game/Scripts/ColorBtn.cs;private implicite;void;Start;
+Assets/_Game/Scripts/ColorBtn.cs;public;void;ChangeColor;Image ImgColor
+Assets/_Game/Scripts/ColorPicker.cs;public;bool;HasColorAtIndex;int index
+Assets/_Game/Scripts/ColorPicker.cs;private;void;OnEnable;
+Assets/_Game/Scripts/ColorPicker.cs;public;void;InitializeView;
+Assets/_Game/Scripts/ColorPicker.cs;public;Color;ColoratItem;int i
+Assets/_Game/Scripts/ColorPicker.cs;private;void;BuildPicker;
+Assets/_Game/Scripts/ColorPicker.cs;private;RectTransform;Strip;Transform parent, string name, float y, Texture2D texture, System.Action<Vector2> changed
+Assets/_Game/Scripts/ColorPicker.cs;private;Text;Label;string name, Transform parent, Vector2 min, Vector2 max
+Assets/_Game/Scripts/ColorPicker.cs;private;RectTransform;Rect;string name, Transform parent, Vector2 min, Vector2 max
+Assets/_Game/Scripts/ColorPicker.cs;private;RectTransform;Cursor;string name, Transform parent
+Assets/_Game/Scripts/ColorPicker.cs;private;void;PickWheel;Vector2 point
+Assets/_Game/Scripts/ColorPicker.cs;private;Color;SelectedColor;
+Assets/_Game/Scripts/ColorPicker.cs;private;void;Apply;
+Assets/_Game/Scripts/ColorPicker.cs;private;void;Refresh;
+Assets/_Game/Scripts/ColorPicker.cs;private;Texture2D;MakeStrip;
+Assets/_Game/Scripts/ColorPicker.cs;private;Texture2D;MakeWheel;
+Assets/_Game/Scripts/ColorPicker.cs;private;Texture2D;MakeCursor;
+Assets/_Game/Scripts/ColorPicker.cs;private;void;OnDisable;
+Assets/_Game/Scripts/ColorPicker.cs;private;void;OnDestroy;
+Assets/_Game/Scripts/ColorPicker.cs;public;void;OnPointerDown;PointerEventData eventData
+Assets/_Game/Scripts/ColorPicker.cs;public;void;OnDrag;PointerEventData eventData
+Assets/_Game/Scripts/ColorPicker.cs;private;void;Select;PointerEventData eventData
+Assets/_Game/Scripts/DraggableUI.cs;private implicite;void;Awake;
+Assets/_Game/Scripts/DraggableUI.cs;public;void;OnPointerDown;PointerEventData eventData
+Assets/_Game/Scripts/DraggableUI.cs;public;void;OnDrag;PointerEventData eventData
+Assets/_Game/Scripts/DressUpScript.cs;private;void;Awake;
+Assets/_Game/Scripts/DressUpScript.cs;private implicite;void;Start;
+Assets/_Game/Scripts/DressUpScript.cs;public;void;RePosPlayer;
+Assets/_Game/Scripts/DressUpScript.cs;public;void;init;
+Assets/_Game/Scripts/DressUpScript.cs;public;void;ActivePlayer;int i
+Assets/_Game/Scripts/DressUpScript.cs;public;void;DressUp;Sprite sprite, string partName, bool playSound = true
+Assets/_Game/Scripts/DressUpScript.cs;public;void;ResetBodyToDefault;bool playSound = true
+Assets/_Game/Scripts/DressUpScript.cs;public;void;DressUpp;Sprite sprite, string partName
+Assets/_Game/Scripts/DressUpScript.cs;public;void;RefreshCharacterPreviews;
+Assets/_Game/Scripts/DressUpScript.cs;private;void;AddLegacyPreviews;List<GameObject> previews
+Assets/_Game/Scripts/DressUpScript.cs;private;void;AddCharacterSlots;GameObject panel
+Assets/_Game/Scripts/DressUpScript.cs;private;void;AddStudioSlots;GameObject panel
+Assets/_Game/Scripts/DressUpScript.cs;private;GameObject;StudioLockCover;Button button, int index
+Assets/_Game/Scripts/DressUpScript.cs;public;bool;IsCharacterUnlocked;int index
+Assets/_Game/Scripts/DressUpScript.cs;public;void;RefreshCharacterLocks;
+Assets/_Game/Scripts/DressUpScript.cs;private;void;AddCharacterPreview;int index, GameObject root
+Assets/_Game/Scripts/DressUpScript.cs;private;Transform;FindCharacterRoot;GameObject root
+Assets/_Game/Scripts/DressUpScript.cs;private;Image;FindPartImage;GameObject root, string partName
+Assets/_Game/Scripts/DressUpScript.cs;public;void;SyncCharacterPreviews;int index
+Assets/_Game/Scripts/DressUpScript.cs;private;void;RestorePartColor;Image image, Sprite sprite, string partName
+Assets/_Game/Scripts/DressUpScript.cs;public;void;ChangeColor;string partName, out Image characterPart, out Image characterPartPnl, out Image characterIcon
+Assets/_Game/Scripts/DressUpScript.cs;private implicite;void;Update;
+Assets/_Game/Scripts/DressUpScript.cs;public;void;UnlockAllCharacters;
+Assets/_Game/Scripts/DressUpScript.cs;public;void;PortraiSwitch;
+Assets/_Game/Scripts/DressUpScript.cs;public;void;LandscapSwitch;
+Assets/_Game/Scripts/DressUpScript.cs;public;void;CopyRectTransform;RectTransform from, RectTransform to
+Assets/_Game/Scripts/DressUpScript.cs;public;void;CopyChildZeroToAll;RectTransform from, RectTransform to
+Assets/_Game/Scripts/fix/PanelChoicesManager.cs;private;void;Awake;
+Assets/_Game/Scripts/fix/PanelChoicesManager.cs;public;PanelChoices;ActivePanel;
+Assets/_Game/Scripts/fix/PanelChoicesManager.cs;public;void;ShowPanel;string t, List<ChildrenParts> parts
+Assets/_Game/Scripts/fix/PanelChoicesManager.cs;public;void;ChangeColor;Color c
+Assets/_Game/Scripts/fix/PanelChoicesManager.cs;public;void;HidePanel;
+Assets/_Game/Scripts/fix/PanelChoicesManager.cs;public;void;SetCharacterImages;Image img, Image imgPnl, Image iconImg
+Assets/_Game/Scripts/fix/PanelChoicesManager.cs;public;void;ShowColorPicker;
+Assets/_Game/Scripts/GachaOnboardingController.cs;public;int;GetSelection;int page
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;OnEnable;
+Assets/_Game/Scripts/GachaOnboardingController.cs;public;void;Begin;bool restorePreferences = true
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;BindButtons;
+Assets/_Game/Scripts/GachaOnboardingController.cs;public;void;SelectChoice;int page, int choice
+Assets/_Game/Scripts/GachaOnboardingController.cs;public;void;Previous;
+Assets/_Game/Scripts/GachaOnboardingController.cs;public;void;Next;
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;Refresh;
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;bool;HasAvailableSelection;int page
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;LateUpdate;
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;AnimateEntrance;int direction
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;UpdateMotion;
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;ResetMotion;
+Assets/_Game/Scripts/GachaOnboardingController.cs;private;void;OnDisable;
+Assets/_Game/Scripts/GachaOnboardingController.cs;public;void;FitToSafeArea;
+Assets/_Game/Scripts/ImagePagination.cs;private implicite;void;Start;
+Assets/_Game/Scripts/ImagePagination.cs;private implicite;void;UpdatePage;
+Assets/_Game/Scripts/ImagePagination.cs;private implicite;void;NextPage;
+Assets/_Game/Scripts/ImagePagination.cs;private implicite;void;PreviousPage;
+Assets/_Game/Scripts/InterstitialAds.cs;private;void;Start;
+Assets/_Game/Scripts/InterstitialAds.cs;private;void;OnDestroy;
+Assets/_Game/Scripts/InterstitialAds.cs;private;void;ShowInterstitial;
+Assets/_Game/Scripts/LightBackgroundPanel.cs;private;void;OnEnable;
+Assets/_Game/Scripts/LightBackgroundPanel.cs;private;void;LateUpdate;
+Assets/_Game/Scripts/LightBackgroundPanel.cs;public;void;Initialize;
+Assets/_Game/Scripts/LightBackgroundPanel.cs;public;void;ChangePage;int direction
+Assets/_Game/Scripts/LightBackgroundPanel.cs;public;void;Refresh;
+Assets/_Game/Scripts/LightCharacterPanel.cs;private;void;OnEnable;
+Assets/_Game/Scripts/LightCharacterPanel.cs;private;void;OnRectTransformDimensionsChange;
+Assets/_Game/Scripts/LightCharacterPanel.cs;private;void;LateUpdate;
+Assets/_Game/Scripts/LightCharacterPanel.cs;public;void;Rebuild;
+Assets/_Game/Scripts/LightCharacterPanel.cs;private;void;LayoutSlots;
+Assets/_Game/Scripts/LightCharacterPanel.cs;private;void;StyleSlot;CharacterButtonScrpt slot
+Assets/_Game/Scripts/LightCharacterPanel.cs;public;void;RefreshSelection;
+Assets/_Game/Scripts/LightCharacterPanel.cs;private;Image;Graphic;Transform parent, string name, Sprite sprite
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;Awake;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;Start;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;Bind;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;ResolvePartTabs;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;LateUpdate;
+Assets/_Game/Scripts/LightCustomizePanel.cs;public;void;ShowCategory;BodyParts category
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;NextPart;
+Assets/_Game/Scripts/LightCustomizePanel.cs;public;void;SelectPart;int index
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;LoadPart;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;int;Number;string name
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;Image;PartImage;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;MatchCurrentItem;
+Assets/_Game/Scripts/LightCustomizePanel.cs;public;void;ChangePage;int delta
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;ChooseItem;int slot
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;ApplyItem;Sprite sprite
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;ClearPart;
+Assets/_Game/Scripts/LightCustomizePanel.cs;public;void;OpenColor;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;CloseColorView;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;SetColorView;bool visible
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;OnDisable;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;bool;CanColorCurrentPart;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;RefreshCategories;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;void;Refresh;
+Assets/_Game/Scripts/LightCustomizePanel.cs;private;string;Friendly;ChildrenParts part
+Assets/_Game/Scripts/LightCustomizePanel.cs;public;void;PreparePreview;
+Assets/_Game/Scripts/LightCustomizePanel.cs;public;void;InitializeForValidation;
+Assets/_Game/Scripts/LightSettingsSwitch.cs;private;void;OnEnable;
+Assets/_Game/Scripts/LightSettingsSwitch.cs;private;void;LateUpdate;
+Assets/_Game/Scripts/LightSettingsSwitch.cs;public;void;Refresh;
+Assets/_Game/Scripts/LoadingPanel.cs;private implicite;void;Start;
+Assets/_Game/Scripts/LoadingPanel.cs;private implicite;System.Collections.IEnumerator;HidePanelAfterSeconds;float seconds
+Assets/_Game/Scripts/NoAdsBtn.cs;private implicite;void;Start;
+Assets/_Game/Scripts/NoAdsBtn.cs;public;void;Onclick;
+Assets/_Game/Scripts/NoAdsBtn.cs;private implicite;void;Update;
+Assets/_Game/Scripts/OrientationUI.cs;private implicite;void;Start;
+Assets/_Game/Scripts/OrientationUI.cs;private implicite;IEnumerator;InitOrientation;
+Assets/_Game/Scripts/OrientationUI.cs;private implicite;void;Update;
+Assets/_Game/Scripts/OrientationUI.cs;private implicite;void;ApplyOrientation;bool isLandscape
+Assets/_Game/Scripts/OrientationUI.cs;private implicite;IEnumerator;INITI;
+Assets/_Game/Scripts/PanelChoices.cs;private implicite;void;Start;
+Assets/_Game/Scripts/PanelChoices.cs;public;void;ShowPanel;string t,List<ChildrenParts> chParts
+Assets/_Game/Scripts/PanelChoices.cs;public;void;HidePanel;
+Assets/_Game/Scripts/PanelChoices.cs;public;void;Remplir;
+Assets/_Game/Scripts/PanelChoices.cs;public;void;RemplirF;
+Assets/_Game/Scripts/PanelChoices.cs;private implicite;void;NextPage;
+Assets/_Game/Scripts/PanelChoices.cs;private implicite;void;PreviousPage;
+Assets/_Game/Scripts/PanelChoices.cs;public;void;HidePanelColor;GameObject p
+Assets/_Game/Scripts/PanelChoices.cs;public;void;ChangeColor;Color a
+Assets/_Game/Scripts/PanelChoices.cs;public;void;SetCharacterImages;Image img, Image imgPnl, Image iconImg
+Assets/_Game/Scripts/PermissionSc.cs;private;void;Awake;
+Assets/_Game/Scripts/PermissionSc.cs;private implicite;void;Start;
+Assets/_Game/Scripts/PermissionSc.cs;private implicite;void;Update;
+Assets/_Game/Scripts/PermissionSc.cs;public;void;OpenPermision;
+Assets/_Game/Scripts/PermissionSc.cs;public;void;AcceptPermission;
+Assets/_Game/Scripts/PermissionSc.cs;public;void;CloseIt;
+Assets/_Game/Scripts/Player Selector.cs;private implicite;void;Update;
+Assets/_Game/Scripts/Player Selector.cs;public;void;SelectPlayerByIndex;int childIndex
+Assets/_Game/Scripts/Player Selector.cs;private implicite;void;SelectPlayer;
+Assets/_Game/Scripts/Player Selector.cs;public;void;StartDrag;
+Assets/_Game/Scripts/Player Selector.cs;public;void;StopDrag;
+Assets/_Game/Scripts/RightPanel.cs;private implicite;void;Start;
+Assets/_Game/Scripts/RightPanel.cs;private implicite;void;Update;
+Assets/_Game/Scripts/SavePanel.cs;private;void;Awake;
+Assets/_Game/Scripts/SavePanel.cs;private implicite;void;Start;
+Assets/_Game/Scripts/SavePanel.cs;private implicite;void;Update;
+Assets/_Game/Scripts/SavePanel.cs;public;void;SaveCharacter;int Index, ChildrenParts PartName, string ItemName
+Assets/_Game/Scripts/SavePanel.cs;public;void;SaveColorPart;int Index, ChildrenParts PartName, int ColorIndex
+Assets/_Game/Scripts/SavePanel.cs;public;void;SaveColorPart;int playerIndex, ChildrenParts partName, Color color
+Assets/_Game/Scripts/SavePanel.cs;public;Color;LoadPartColor;int playerIndex, ChildrenParts partName, ColorPicker palette, Color fallback
+Assets/_Game/Scripts/SavePanel.cs;public;void;ClearPartColor;int playerIndex, ChildrenParts partName
+Assets/_Game/Scripts/SavePanel.cs;public;string;LoadCharacter;int PlayerIndex, ChildrenParts PartName , out string SpriteName
+Assets/_Game/Scripts/SavePanel.cs;public;int;LoadColors;int PlayerIndex, ChildrenParts PartName, out int ColorName
+Assets/_Game/Scripts/SavePanel.cs;public;void;SaveBackGround;int i
+Assets/_Game/Scripts/SavePanel.cs;public;int;LoadBackground;out int i
+Assets/_Game/Scripts/SavingSystem.cs;private implicite;void;Start;
+Assets/_Game/Scripts/SavingSystem.cs;private implicite;void;Update;
+Assets/_Game/Scripts/SettingsMngr.cs;private;void;Awake;
+Assets/_Game/Scripts/SettingsMngr.cs;private implicite;void;Start;
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;Init;
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;OnclickM;
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;OnclickS;
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;Stop;
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;Restart;
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;PlaySFX;AudioClip clip
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;TakeScreenshot;
+Assets/_Game/Scripts/SettingsMngr.cs;public;void;OnecLICK;
+Assets/_Game/Scripts/SettingsMngr.cs;private implicite;void;Update;
+Assets/_Game/Scripts/SoundManager.cs;private;void;ResetStatics;
+Assets/_Game/Scripts/SoundManager.cs;private;void;Initialize;
+Assets/_Game/Scripts/SoundManager.cs;private;SoundManager;EnsureInstance;
+Assets/_Game/Scripts/SoundManager.cs;private;void;Awake;
+Assets/_Game/Scripts/SoundManager.cs;private;void;OnDestroy;
+Assets/_Game/Scripts/SoundManager.cs;private;void;OnSceneLoaded;Scene scene, LoadSceneMode mode
+Assets/_Game/Scripts/SoundManager.cs;private;IEnumerator;BindAfterStart;Scene scene
+Assets/_Game/Scripts/SoundManager.cs;private;void;BindScene;Scene scene
+Assets/_Game/Scripts/SoundManager.cs;public;void;BindButtons;GameObject root
+Assets/_Game/Scripts/SoundManager.cs;public;void;PlayClick;
+Assets/_Game/Scripts/SoundManager.cs;public;void;PlayClothesChange;
+Assets/_Game/Scripts/SoundManager.cs;public;void;PlayEffect;AudioClip clip
+Assets/_Game/Scripts/SoundManager.cs;private;void;Queue;AudioClip clip, int priority
+Assets/_Game/Scripts/SoundManager.cs;public;void;RefreshSoundSetting;
+Assets/_Game/Scripts/SoundManager.cs;private;void;LateUpdate;
+Assets/_Game/Scripts/StartGame.cs;private implicite;void;Start;
+Assets/_Game/Scripts/StartGame.cs;private implicite;void;Update;
+Assets/_Game/Scripts/StartGame.cs;public;void;Play;
+Assets/_Game/Scripts/UiMnager.cs;private;void;Awake;
+Assets/_Game/Scripts/UiMnager.cs;private implicite;void;Start;
+Assets/_Game/Scripts/UiMnager.cs;public;void;OpenChoicePanel;
+Assets/_Game/Scripts/UiMnager.cs;public;void;CloseChoicePanel;
+Assets/_Game/Scripts/UiMnager.cs;public;void;LoadBackground;
+Assets/_Game/Scripts/UiMnager.cs;private implicite;void;Update;
+Assets/_Game/Scripts/UiMnager.cs;public;void;OpenPanel;GameObject panel
+Assets/_Game/Scripts/UiMnager.cs;public;void;Init;
+Assets/_Game/Scripts/UiMnager.cs;public;void;ShowSettings;
+Assets/_Game/Scripts/UiMnager.cs;public;void;ChooseBackGroundP;
+Assets/_Game/Scripts/UiMnager.cs;public;void;SeeViews;
+Assets/_Game/Scripts/UiMnager.cs;public;void;AnimationPanel;
+Assets/_Game/Scripts/UiMnager.cs;public;void;ChangeBG;Image IMG
+Assets/_Game/Scripts/UiMnager.cs;public;void;TakeScreenshot;
+Assets/_Game/Scripts/UiMnager.cs;private;IEnumerator;CaptureAndSaveScreenshot;
+Assets/_Game/Scripts/UiMnager.cs;private implicite;string;GetAndroidDownloadsPath;
+Assets/_RemoteControl/JsonLoader/LoadNextScene.cs;public;void;NextScene;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.Ads.cs;private;void;NotifyConfigApplied;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.Connection.cs;public;void;ValidateScenePilotConnection;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.Connection.cs;private;void;ValidateScenePilotConnection;bool logSuccess
+Assets/_RemoteControl/JsonLoader/RemoteContentController.Connection.cs;private;string;PackageFromConfigUrl;string url
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;Start;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;OnDestroy;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;RetryFailedDownloads;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;RefreshNow;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;LoadActiveConfig;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;IEnumerator;SyncRemoteContent;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;FinishSequenceWhenDownloadLoadingIsOnlyEnabledPanel;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;IEnumerator;DownloadConfig;Action<bool, string, string> callback
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;IEnumerator;DownloadJobWithRetries;DownloadJob job, int completedJobs, int totalJobs
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;ShouldFailImmediately;UnityWebRequest request
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;string;GetRequestError;UnityWebRequest request
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;float;GetRetryDelay;int attempt
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;BuildDownloadQueue;RemoteConfigData config, List<DownloadJob> queue, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;AllRequiredFilesAvailable;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;ApplyConfig;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;ApplyOptionImages;RemoteSlideBinding binding, string sliderId, int optionIndex, RemoteOptionData option
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;ApplyDynamicSlidesImmediately;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;VerifyDynamicSlidesApplied;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;TryLoadElementImage;ImageElementBinding element, string path
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;ApplyInspectorFallbacks;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;CaptureOriginalSlideSprites;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;ApplyBindingFallback;RemoteSlideBinding binding
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;ApplyFallbackImages;RemoteSlideBinding binding
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;ApplyElementFallback;ImageElementBinding element
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;CaptureOriginalSpriteIfNeeded;ImageElementBinding element
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;FinishRemoteConfigDisabled;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;DestroySlideRuntimeImages;RemoteSlideBinding binding
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;DestroyElementRuntimeImage;ImageElementBinding element
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;RemoteSlideData;FindSlide;RemoteConfigData config, string id
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;RemoteImageData;FindImageByKey;RemoteOptionData option, string key
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;string;GetImagePath;string sliderId, int optionIndex, string key, int version
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;string;FindNewestCachedVersion;string sliderId, int optionIndex, string key
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;ValidateFile;string path, RemoteImageData image, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;IsCachedFileValid;string path, RemoteImageData image
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;string;ComputeSha256;string path
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;PromoteTempFile;string temp, string final
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;PromotePendingConfig;string json
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;ValidateConfig;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;RemoteConfigData;ParseConfig;string json
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;RemoteConfigData;LoadConfigFromFile;string path
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;bool;SafeWriteText;string path, string value
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;DeleteStalePartFiles;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;TryDeleteFile;string path
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;string;MakeSafeFileName;string value
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;bool;HasInternetConnection;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;IEnumerator;CheckInternetConnection;Action<bool> completed
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;IEnumerator;FinishNetworkFailure;string message, bool serverResponded = false
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;private;void;ShowNoInternet;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;FinishWithFailure;string message
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;SetDownloadUIState;bool showProgress, bool showRetry
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;SetStatus;string text
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;ResetProgress;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.cs;public;void;UpdateProgressUI;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;string;StaticTemplateId;string id
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;IsRepeatableStaticId;string id
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;IsStaticSequencePanelId;string id
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;string;PanelTemplateId;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;StaticWarning;string message
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;StaticLog;string message
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;AutoRegisterStaticPanels;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;void;RegisterStaticPanel;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;void;UnregisterStaticPanel;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;StaticIdValid;string id
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;InitializeStaticBindings;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;InitializeStaticPanel;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;RememberStaticSprite;RemoteStaticPanel.Element e
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;RemoteStaticPanel;FindStaticPanelInstance;string id
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;RemoteStaticPanel;FindStaticTemplate;string templateId
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;EnsureStaticPanelInstances;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;IEnumerable<RemoteStaticPanel>;ValidStaticPanels;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;IEnumerable<RemoteStaticPanel.Element>;ValidStaticElements;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;RemoteStaticPanelData;StaticData;RemoteConfigData config, string id
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;RemoteStaticElementData;StaticElement;RemoteStaticPanelData p, string key
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ParseStaticPanels;string json, RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;ValidateStaticConfig;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;ValidateStaticStoreUrls;RemoteStaticPanelData panel, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;ValidateStaticElementUrl;string panelId, RemoteStaticElementData element, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;StaticHttpsUrlValid;string value
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;StaticUrlActionAllowed;string panelId, string elementKey
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;string;StaticImagePath;string panel, RemoteImageData image
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;string;LegacyStaticImagePath;string panel, RemoteImageData image
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;string;ResolveStaticImagePath;string panel, RemoteImageData image
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;StaticImageConflict;RemoteStaticPanel owner, RemoteStaticPanel.Element element
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;AddStaticDownloads;RemoteConfigData config, List<DownloadJob> queue, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;CheckStaticFiles;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;DeferStatic;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ApplyStaticPanels;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;StaticActivationSafe;RemoteStaticPanel p, RemoteStaticPanel.Element e
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ApplyStaticPanel;RemoteStaticPanel panel, RemoteStaticPanelData data
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;StaticAdActionValid;string value
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ResetStaticInteractions;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ConfigureRateUsStoreUrls;RemoteStaticPanel panel, RemoteStoreUrlsData storeUrls
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ConfigureStaticUrlInteraction;RemoteStaticPanel panel, RemoteStaticPanel.Element binding, RemoteStaticElementData value
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ConfigureStaticAdInteraction;RemoteStaticPanel panel, RemoteStaticPanel.Element binding, RemoteStaticElementData value
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;RestoreStaticLocalSprite;RemoteStaticPanel.Element element
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ApplyStaticPanelActivation;RemoteStaticPanel panel, RemoteStaticPanelData data
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;SetStaticPanelVisible;RemoteStaticPanel panel, bool visible
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;HideRemoteStaticSequencePanels;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;IsRemoteStaticPanelEligible;RemoteStaticPanel panel, RemoteStaticPanelData data
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;HasEligibleRemoteStaticSequence;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;FinishUnavailableRemoteStaticSequence;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;StartStaticPanelSequence;RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;EnsureSingleVisibleStaticSequencePanel;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;FinishStaticPanelSequence;RemoteStaticPanel current, string message
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;CanAdvanceStaticPanel;RemoteStaticPanel panel, bool ignoreBusyState
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;CanAdvanceStaticPanel;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;CanRunStaticLoadingPanel;RemoteStaticPanel panel
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;ShowNextStaticPanel;RemoteStaticPanel current
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;public;bool;ShowNextStaticLoadingPanel;RemoteStaticPanel current
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;ShowNextStaticPanel;RemoteStaticPanel current, bool ignoreBusyState
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;StaticPanelActivationSafe;RemoteStaticPanel panel, bool logWarning
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;string;StaticHierarchyPath;Transform target
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;string;StaticFirstInactiveAncestor;Transform target
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ApplyStaticEnabledState;GameObject target, bool enabled
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;ApplyStaticPanelsImmediately;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;VerifyStaticPanelsApplied;RemoteConfigData config, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;LateUpdate;
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;FlushDeferredStaticPanels;bool force = false
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ReleaseStaticImages;bool forceDestroyRuntime = false
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;InRange;float? value, float min, float max
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;bool;ValidateStaticPresentation;RemoteStaticElementData e, out string error
+Assets/_RemoteControl/JsonLoader/RemoteContentController.StaticPanels.cs;private;void;ApplyStaticPresentation;RemoteStaticPanel panel, RemoteStaticPanel.Element binding, RemoteStaticElementData value, bool imageConflict
+Assets/_RemoteControl/JsonLoader/RemoteEndlessLoading.cs;private;void;Reset;
+Assets/_RemoteControl/JsonLoader/RemoteEndlessLoading.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteEndlessLoading.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/RemoteEndlessLoading.cs;private;void;Update;
+Assets/_RemoteControl/JsonLoader/RemoteEndlessLoading.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/RemoteEndlessLoading.cs;private;void;SetSliderProgress;float normalized
+Assets/_RemoteControl/JsonLoader/RemoteEndlessLoading.cs;private;void;ResolveReferences;
+Assets/_RemoteControl/JsonLoader/RemoteImageFallbackLabel.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteImageFallbackLabel.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/RemoteImageFallbackLabel.cs;private;void;OnValidate;
+Assets/_RemoteControl/JsonLoader/RemoteImageFallbackLabel.cs;private;void;LateUpdate;
+Assets/_RemoteControl/JsonLoader/RemoteImageFallbackLabel.cs;private;void;CaptureLocalSprite;
+Assets/_RemoteControl/JsonLoader/RemoteImageFallbackLabel.cs;private;void;Refresh;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;public;void;PresentNativeReview;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;private;IEnumerator;PresentAndContinue;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;private;bool;IsVisible;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;private;void;Update;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;private;void;ContinueWhenReady;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;public;void;RateNow;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;public;void;Later;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;public;void;Close;
+Assets/_RemoteControl/JsonLoader/RemoteRateUsPanel.cs;public;void;ConfigureRemoteStoreUrls;string androidUrl, string iosUrl
+Assets/_RemoteControl/JsonLoader/RemoteSelectableAnimationRelay.cs;public;void;Configure;RemoteStaticPanelAnimator animationOwner, Selectable target
+Assets/_RemoteControl/JsonLoader/RemoteSelectableAnimationRelay.cs;public;void;OnPointerEnter;PointerEventData eventData
+Assets/_RemoteControl/JsonLoader/RemoteSelectableAnimationRelay.cs;public;void;OnPointerExit;PointerEventData eventData
+Assets/_RemoteControl/JsonLoader/RemoteSelectableAnimationRelay.cs;public;void;OnPointerDown;PointerEventData eventData
+Assets/_RemoteControl/JsonLoader/RemoteSelectableAnimationRelay.cs;public;void;OnPointerUp;PointerEventData eventData
+Assets/_RemoteControl/JsonLoader/RemoteSelectableAnimationRelay.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;public;void;Configure;string newPanelId, string newElementKey, string newAction
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;private;void;OnDestroy;
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;private;void;ResolveTargets;
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;private;void;BindButtonOnce;
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;private;void;HandleButtonClick;
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;public;void;OnPointerClick;PointerEventData eventData
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;public;void;OnSubmit;BaseEventData eventData
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;private;void;RequestConfiguredAd;
+Assets/_RemoteControl/JsonLoader/RemoteStaticAdInteraction.cs;private;AdAction;ParseAction;string value
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;Start;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;Update;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;public;void;StartLoading;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;public;void;CompleteNow;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;CompleteAndAdvance;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;SetSliderValue;float normalizedValue
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;ApplyFillPadding;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;ResetLoading;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;bool;IsPanelReady;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;void;ResolveReferences;
+Assets/_RemoteControl/JsonLoader/RemoteStaticLoadingStep.cs;private;bool;IsLoadingPanel;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanel.cs;private;RemoteContentController;ResolveController;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanel.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanel.cs;private;void;OnDestroy;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanel.cs;public;void;BindNextButton;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanel.cs;public;void;ShowNextPanel;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanel.cs;public;void;FillStandardKeys;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;LateUpdate;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;OnDestroy;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;public;void;PlayShowIfNeeded;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;internal;void;SetHovered;Selectable selectable, bool hovered
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;internal;void;SetPressed;Selectable selectable, bool pressed
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;EnsurePanelCanvasGroup;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;CapturePanelState;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;DiscoverAndBindControls;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;OrderChoicesForEntrance;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;AddControl;Selectable selectable, HashSet<Selectable> unique
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;CaptureEntranceItems;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;IEnumerator;PlayOrderedEntrance;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;ApplyRandomChoiceEntrance;EntranceState item, Vector3 targetScale, float progress, float t, int style
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;IEnumerator;ShuffleChoices;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;IEnumerator;BumpChoicesTogether;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;RestoreEntranceItems;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;IEnumerator;PlayShowRoutine;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;OnToggleValueChanged;Toggle toggle, bool selected
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;IEnumerator;ShakeChoice;ControlState state
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;FadeToInteractionState;ControlState state
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;StartInteractionRoutine;ControlState state, IEnumerator routine
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;IEnumerator;FadeControlRoutine;ControlState state, float targetAlpha, Vector3 targetScale, float duration
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;IEnumerator;PlayToggleSelectRoutine;ControlState state
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;bool;IsOtherChoice;ControlState state
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;float;GetInteractionTargetAlpha;ControlState state
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;Vector3;GetInteractionTargetScale;ControlState state
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;ControlState;FindControl;Selectable selectable
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;ApplyInteractionStateImmediately;ControlState state
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;CancelAndRestore;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;RestorePanelState;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;void;RestoreControlAlpha;
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;float;EaseInQuart;float value
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;float;ChoiceEntranceBump;float t
+Assets/_RemoteControl/JsonLoader/RemoteStaticPanelAnimator.cs;private;float;EaseOutCubic;float value
+Assets/_RemoteControl/JsonLoader/RemoteStaticUrlInteraction.cs;public;void;Configure;string newPanelId, string newElementKey, string newUrl
+Assets/_RemoteControl/JsonLoader/RemoteStaticUrlInteraction.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/RemoteStaticUrlInteraction.cs;private;void;OnDestroy;
+Assets/_RemoteControl/JsonLoader/RemoteStaticUrlInteraction.cs;private;void;ResolveButton;
+Assets/_RemoteControl/JsonLoader/RemoteStaticUrlInteraction.cs;private;void;BindOnce;
+Assets/_RemoteControl/JsonLoader/RemoteStaticUrlInteraction.cs;private;void;OpenConfiguredUrl;
+Assets/_RemoteControl/JsonLoader/RemoteStaticUrlInteraction.cs;private;string;SafeHttpsUrl;string value
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;bool;RejectEarlyEditorMockReward;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;RecoverFullScreenAds;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;OnApplicationPause;bool paused
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;OnApplicationFocus;bool focused
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;DeferAutomaticInterstitialAfterExternalBreak;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;RequestAdLoad;bool rewarded
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;ScheduleAdRetry;bool rewarded, string error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;ResetAdState;AdLoadState state
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;string;ShowRejection;bool rewarded, string placementName
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;Reset;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;Start;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;OnDestroy;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;Update;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;ApplyRemoteConfig;RemoteContentController.RemoteConfigData config
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;SetGdprConsent;bool consent
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;SetCcpaOptOut;bool optedOut
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;SetCoppa;bool isChild
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;LaunchTestSuite;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;ShowBanner;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;HideBanner;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;bool;ShowInterstitial;string placementName = null
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;ShowInterstitialNow;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;bool;RegisterLevelCompleted;"string placementName = ""level_end"""
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;NotifyLevelCompleted;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;bool;ShowRewarded;string placementName = null
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;ShowRewardedNow;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;void;LoadRewardedNow;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;bool;ShowRewardedFor;Action rewardCallback, string placementName = null
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;bool;IsInterstitialReady;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;public;bool;IsRewardedReady;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;ResolveController;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;RemoteContentController.RemoteAdsPlatformData;SelectPlatform;RemoteContentController.RemoteAdsData config
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;bool;IsAdsAllowed;RemoteContentController.RemoteConfigData root, RemoteContentController.RemoteAdsData ads, RemoteContentController.RemoteAdsPlatformData platform
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;BindLevelPlayEvents;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;UnbindLevelPlayEvents;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleInitializationSuccess;LevelPlayConfiguration configuration
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleInitializationFailed;LevelPlayInitError error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;BuildEnabledAdObjects;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;BuildBanner;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;BuildInterstitial;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;BuildRewarded;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;bool;CanShowInterstitial;string placementName
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;bool;CanRunAutomaticInterstitials;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleStaticPanelSequenceFinished;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;ScheduleNextAutomaticInterstitial;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;IEnumerator;ShowAutomaticInterstitialAfterCountdown;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;UpdateAdBreakCountdownText;int seconds
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;SetAdBreakPanelVisible;bool visible
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;PauseGameForAdBreak;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;RestoreGameAfterAdBreak;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;StopAdBreakCountdown;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;bool;PlacementAllowed;string placementName
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;DisableAdsImmediately;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;DestroyAdObjects;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;DestroyBanner;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;DestroyInterstitial;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;DestroyRewarded;
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleBannerLoaded;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleBannerLoadFailed;LevelPlayAdError error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleBannerDisplayFailed;LevelPlayAdInfo info, LevelPlayAdError error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleInterstitialLoaded;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleInterstitialLoadFailed;LevelPlayAdError error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleInterstitialDisplayed;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleInterstitialDisplayFailed;LevelPlayAdInfo info, LevelPlayAdError error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleInterstitialClosed;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleRewardedLoaded;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleRewardedLoadFailed;LevelPlayAdError error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleRewardedDisplayFailed;LevelPlayAdInfo info, LevelPlayAdError error
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleRewardedDisplayed;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleRewardGranted;LevelPlayAdInfo info, LevelPlayReward reward
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;HandleRewardedClosed;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;string;RewardAdId;LevelPlayAdInfo info
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;LevelPlayBannerPosition;ParseBannerPosition;string value
+Assets/_RemoteControl/JsonLoader/ScenePilotAdsController.cs;private;void;Log;string message
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;public;void;NotifyStaticSequenceFinished;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;Reset;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;OnDestroy;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;Update;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;BindRemoteContent;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;UnbindRemoteContent;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;public;void;BeginGameplayTimer;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;bool;CanPresentReviewNow;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;public;void;RequestAndroidReviewNow;System.Action onFinished
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;IEnumerator;RequestAndroidReviewStep;System.Action onFinished
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;IEnumerator;RequestNativeReview;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;CompleteRequest;string message
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;FailRequest;string message
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;OnApplicationPause;bool paused
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;OnApplicationFocus;bool focused
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;OnApplicationQuit;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;SaveTimer;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;public;void;ResetReviewStateForTesting;
+Assets/_RemoteControl/JsonLoader/ScenePilotNativeReviewController.cs;private;void;Log;string message
+Assets/_RemoteControl/JsonLoader/ScenePilotSequenceExit.cs;private;void;Reset;
+Assets/_RemoteControl/JsonLoader/ScenePilotSequenceExit.cs;private;void;Awake;
+Assets/_RemoteControl/JsonLoader/ScenePilotSequenceExit.cs;private;void;OnEnable;
+Assets/_RemoteControl/JsonLoader/ScenePilotSequenceExit.cs;private;void;OnDisable;
+Assets/_RemoteControl/JsonLoader/ScenePilotSequenceExit.cs;public;void;ContinueToGame;
+Assets/_RemoteControl/GameReview/GameReviewButton.cs;public;void;ShowReview;
+Assets/_RemoteControl/GameReview/GameReviewPanel.cs;private;void;Awake;
+Assets/_RemoteControl/GameReview/GameReviewPanel.cs;private;void;OnDestroy;
+Assets/_RemoteControl/GameReview/GameReviewPanel.cs;private;void;Update;
+Assets/_RemoteControl/GameReview/GameReviewPanel.cs;private;void;OnDisable;
+Assets/_RemoteControl/GameReview/GameReviewPanel.cs;private;IEnumerator;RequestReview;
+Assets/_RemoteControl/GameReview/GameReviewPanel.cs;public;void;Open;
