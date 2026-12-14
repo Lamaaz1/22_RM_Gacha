@@ -384,6 +384,7 @@ MonoBehaviour:
   remoteContent: {fileID: 1044341670602601731}
   initializeInEditor: 1
   debugLogs: 1
+  enableBanner: 1
   adBreakPanel: {fileID: 6312925919341147414}
   adBreakCountdownText: {fileID: 6702428485649790633}
   adBreakCountdownFormat: Ad break in {0}

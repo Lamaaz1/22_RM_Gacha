@@ -22,6 +22,10 @@ public sealed class ScenePilotAdsController : MonoBehaviour
     public bool initializeInEditor;
     public bool debugLogs = true;
 
+    [Header("BANNER")]
+    [Tooltip("Allow banner ads in this game. Disable to prevent banner loading and display, even when remote config enables them.")]
+    public bool enableBanner = true;
+
     [Header("AD BREAK COUNTDOWN")]
     [Tooltip("Keep this panel under the persistent AdsManager so it survives scene changes.")]
     public GameObject adBreakPanel;
@@ -49,6 +53,7 @@ public sealed class ScenePilotAdsController : MonoBehaviour
     private RemoteContentController.RemoteAdsData adsConfig;
     private RemoteContentController.RemoteAdsPlatformData platformConfig;
     private LevelPlayBannerAd bannerAd;
+    private bool lastBannerEnabled = true;
     private LevelPlayInterstitialAd interstitialAd;
     private LevelPlayRewardedAd rewardedAd;
     private string initializedAppKey;
@@ -255,6 +260,8 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     private void Update()
     {
+        if (lastBannerEnabled != enableBanner)
+            SetBannerEnabled(enableBanner);
         if (Time.realtimeSinceStartup >= nextReadinessCheck)
         {
             nextReadinessCheck = Time.realtimeSinceStartup + 1f;
@@ -350,6 +357,11 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     public void ShowBanner()
     {
+        if (!enableBanner)
+        {
+            DestroyBanner();
+            return;
+        }
         if (!adsAllowed || bannerAd == null)
             return;
 
@@ -362,6 +374,16 @@ public sealed class ScenePilotAdsController : MonoBehaviour
     public void HideBanner()
     {
         bannerAd?.HideAd();
+    }
+
+    public void SetBannerEnabled(bool enabled)
+    {
+        enableBanner = enabled;
+        lastBannerEnabled = enabled;
+        if (!enabled)
+            DestroyBanner();
+        else if (sdkInitialized && adsAllowed && platformConfig != null)
+            BuildBanner();
     }
 
     public bool ShowInterstitial(string placementName = null)
@@ -593,6 +615,11 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     private void BuildBanner()
     {
+        if (!enableBanner)
+        {
+            DestroyBanner();
+            return;
+        }
         RemoteContentController.RemoteBannerData data = platformConfig.banner;
         if (data == null || !data.enabled || string.IsNullOrWhiteSpace(data.adUnitId))
         {
@@ -863,6 +890,11 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     private void HandleBannerLoaded(LevelPlayAdInfo info)
     {
+        if (!enableBanner)
+        {
+            DestroyBanner();
+            return;
+        }
         bannerReady = true;
         bannerAd?.ShowAd();
     }
