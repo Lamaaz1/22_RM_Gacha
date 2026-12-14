@@ -1,0 +1,16 @@
+{
+  "MonoBehaviour": {
+    "Version": 5,
+    "EnableBurstCompilation": false,
+    "EnableOptimisations": true,
+    "EnableSafetyChecks": false,
+    "EnableDebugInAllBuilds": false,
+    "DebugDataKind": 1,
+    "EnableArmv9SecurityFeatures": false,
+    "CpuTargetsArm64": 512,
+    "OptimizeFor": 0,
+    "FloatMode": 0,
+    "StackProtector": 0,
+    "StackProtectorBufferSize": 8
+  }
+}
