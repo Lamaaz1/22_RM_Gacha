@@ -856,7 +856,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1044341670602601731, guid: be105f25c9ce4c1eb273264de331ef07, type: 3}
       propertyPath: configUrl
-      value: https://scenepilot.rmgamestudio.com/content/com.makarovamaria.lensforge/remote_config.json
+      value: https://scenepilot.rmgamestudio.com/content/com.ank.game.burger.master/remote_config.json
       objectReference: {fileID: 0}
     - target: {fileID: 3023751754543228779, guid: be105f25c9ce4c1eb273264de331ef07, type: 3}
       propertyPath: m_Sprite
@@ -864,7 +864,7 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: addf194081e539a4ca6480bea5242efb, type: 3}
     - target: {fileID: 3266937356371998918, guid: be105f25c9ce4c1eb273264de331ef07, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.1766205
+      value: -1.1766357
       objectReference: {fileID: 0}
     - target: {fileID: 3484551621004439220, guid: be105f25c9ce4c1eb273264de331ef07, type: 3}
       propertyPath: enableBanner
@@ -912,7 +912,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6116527595641504815, guid: be105f25c9ce4c1eb273264de331ef07, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6515237336820500715, guid: be105f25c9ce4c1eb273264de331ef07, type: 3}
       propertyPath: m_IsActive
