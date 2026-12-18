@@ -336,17 +336,17 @@ public sealed class ScenePilotAdsController : MonoBehaviour
 
     public void SetGdprConsent(bool consent)
     {
-        LevelPlayPrivacySettings.SetGDPRConsent(consent);
+        LevelPlay.SetConsent(consent);
     }
 
     public void SetCcpaOptOut(bool optedOut)
     {
-        LevelPlayPrivacySettings.SetCCPA(optedOut);
+        LevelPlay.SetMetaData("do_not_sell", optedOut ? "true" : "false");
     }
 
     public void SetCoppa(bool isChild)
     {
-        LevelPlayPrivacySettings.SetCOPPA(isChild);
+        LevelPlay.SetMetaData("is_child_directed", isChild ? "true" : "false");
     }
 
     public void LaunchTestSuite()
